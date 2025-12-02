@@ -1,0 +1,31 @@
+﻿# Laravel
+/vendor/
+/node_modules/
+/public/storage
+/storage/*.key
+/.env
+/.env.backup
+/.phpunit.result.cache
+/database/database.sqlite
+/database/database.sqlite-journal
+
+# Sistema
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+/storage/logs/*
+!storage/logs/.gitkeep
+
+# Cache
+/bootstrap/cache/*
+!bootstrap/cache/.gitkeep
+
+# Ambiente
+.env.example
+.env.testing

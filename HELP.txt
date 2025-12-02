@@ -1,0 +1,50 @@
+﻿=== EXERCÍCIO LARAVEL - SERVIÇOS E MICROSERVIÇOS ===
+
+ESTRUTURA CRIADA:
+1. NotificationService (Interface + Service)
+2. OrderService API 
+3. Consumer do OrderService
+
+COMO TESTAR:
+
+1. Inicie o servidor PHP:
+   php -S localhost:8000 -t public
+
+2. Acesse no navegador:
+   http://localhost:8000
+
+3. Endpoints da API:
+   http://localhost:8000/api.php/test-notification
+   http://localhost:8000/api.php/test-order  
+   http://localhost:8000/api.php/test-consumer
+
+RESULTADOS ESPERADOS:
+
+1. NotificationService:
+   {"result":"Notificação enviada para Juliana: Sua compra foi confirmada!"}
+
+2. OrderService:
+   {
+     "status": "success",
+     "order": {
+       "id": 4721,
+       "product": "Notebook",
+       "quantity": 2
+     }
+   }
+
+3. Order Consumer:
+   {
+     "status": "success",
+     "order": {
+       "id": 3852,
+       "product": "Smartphone",
+       "quantity": 1
+     }
+   }
+
+ARQUIVOS IMPORTANTES:
+- app/Interfaces/NotificationServiceInterface.php
+- app/Services/NotificationService.php  
+- app/Http/Controllers/*.php
+- public/api.php (roteador)
